@@ -1,0 +1,8 @@
+{
+  "scraperVersion": 4,
+  "updatedAt": 1795919613282,
+  "minAppVersion": "1.0.0",
+  "sourceHash": "1d5496bac4c7245725bcfe8c7e6f0575961b810de368501d4c57ed745c261b0a",
+  "bodyHash": "a7dfe6e9e7a31829bd1356c43359a8cb2f6de20e0fef6181cd75e18a43c11494",
+  "changelog": "Added AIXI-DOWNLOADER TikTok fallback scrapers | scrapr 1.1.0 (17 platform)"
+}
